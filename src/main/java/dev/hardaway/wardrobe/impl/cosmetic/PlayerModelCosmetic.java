@@ -115,6 +115,7 @@ public class PlayerModelCosmetic extends CosmeticAsset implements AppearanceCosm
                 model.getLight(),
                 model.getParticles(),
                 model.getTrails(),
+                model.getBlockCollisionEffects(),
                 model.getPhysicsValues(),
                 model.getDetailBoxes(),
                 model.getPhobia(),

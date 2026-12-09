@@ -203,6 +203,7 @@ public class PlayerWardrobeSystems {
                     contextModel.getLight(),
                     contextModel.getParticles(),
                     contextModel.getTrails(),
+                    contextModel.getBlockCollisionEffects(),
                     contextModel.getPhysicsValues(),
                     contextModel.getDetailBoxes(),
                     contextModel.getPhobia(),

@@ -34,6 +34,7 @@ public class HytaleBodyCharacteristicCosmetic extends HytaleCosmetic {
                 model.getLight(),
                 model.getParticles(),
                 model.getTrails(),
+                model.getBlockCollisionEffects(),
                 model.getPhysicsValues(),
                 model.getDetailBoxes(),
                 model.getPhobia(),
